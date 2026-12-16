@@ -21,7 +21,7 @@ spring.datasource.url=jdbc:mysql://localhost:3307/minha_api_db?useSSL=false&serv
 
 # Credenciais de acesso ao servidor MySQL
 spring.datasource.username=root
-spring.datasource.password=351521
+spring.datasource.password=${DB_PASSWORD}
 
 # Driver JDBC responsável por fazer a ponte entre o Java e o MySQL
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
